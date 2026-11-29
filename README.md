@@ -27,5 +27,3 @@ Precisa apenas de Python 3, sem bibliotecas externas. No terminal:
 ```bash
 python "trabalho em kaio.py
 ```
-
-Também dá para rodar no Google Colab ou no VS Code.
